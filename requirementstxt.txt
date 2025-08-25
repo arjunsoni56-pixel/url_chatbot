@@ -1,0 +1,22 @@
+# Streamlit app framework
+streamlit==1.48.1
+
+# Environment variable support
+python-dotenv==1.0.1
+
+# LangChain ecosystem
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-chroma==0.1.4
+langchain-groq==0.1.4
+langchain-huggingface==0.0.3
+
+# Hugging Face
+huggingface-hub==0.23.5
+sentence-transformers==2.7.0
+
+# Data + utils
+numpy==1.26.4
+pandas==2.2.2
+requests==2.32.3
+tiktoken==0.7.0
